@@ -1,0 +1,330 @@
+{
+  "retrieval_dense_e5_small": {
+    "recall@1": 0.9441624365482234,
+    "recall@3": 0.9974619289340102,
+    "recall@5": 0.9991539763113367,
+    "mrr": 0.9702481669486746,
+    "n": 4728
+  },
+  "country": {
+    "cross_encoder": {
+      "runs": [
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 0,
+          "best_epoch": 3,
+          "val_macro_f1": 0.9164831747216521,
+          "minutes": 2.16,
+          "macro_f1": 0.9107060528222354,
+          "macro_f1_ci95": [
+            0.8828229851837933,
+            0.9346258142898421
+          ],
+          "balanced_accuracy": 0.9110352936005626,
+          "per_class_f1": {
+            "supported": 0.8690476190476191,
+            "contradicted": 0.8630705394190872,
+            "insufficient_evidence": 1.0
+          },
+          "n": 785
+        },
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 1,
+          "best_epoch": 3,
+          "val_macro_f1": 0.9236633147461172,
+          "minutes": 2.15,
+          "macro_f1": 0.9146049250844422,
+          "macro_f1_ci95": [
+            0.8880194699394196,
+            0.9343673932587927
+          ],
+          "balanced_accuracy": 0.9144196114627285,
+          "per_class_f1": {
+            "supported": 0.8781431334622823,
+            "contradicted": 0.8656716417910447,
+            "insufficient_evidence": 1.0
+          },
+          "n": 785
+        },
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 2,
+          "best_epoch": 3,
+          "val_macro_f1": 0.9207116491447662,
+          "minutes": 2.15,
+          "macro_f1": 0.9059445156420433,
+          "macro_f1_ci95": [
+            0.8830143313452791,
+            0.923249986275564
+          ],
+          "balanced_accuracy": 0.90525008790436,
+          "per_class_f1": {
+            "supported": 0.8715083798882681,
+            "contradicted": 0.8463251670378619,
+            "insufficient_evidence": 1.0
+          },
+          "n": 785
+        }
+      ],
+      "macro_f1_mean": 0.9104184978495736,
+      "macro_f1_sd": 0.004337359660464561,
+      "ensemble": {
+        "macro_f1": 0.9119578760541632,
+        "macro_f1_ci95": [
+          0.8902486547117262,
+          0.931167129764745
+        ],
+        "balanced_accuracy": 0.9119198312236287,
+        "per_class_f1": {
+          "supported": 0.8732943469785575,
+          "contradicted": 0.8625792811839323,
+          "insufficient_evidence": 1.0
+        },
+        "n": 785
+      },
+      "risk_coverage": {
+        "1.0": {
+          "accuracy": 0.9171974522292994,
+          "macro_f1": 0.9119578760541632
+        },
+        "0.9": {
+          "accuracy": 0.9560906515580736,
+          "macro_f1": 0.9496785804607503
+        },
+        "0.8": {
+          "accuracy": 0.9681528662420382,
+          "macro_f1": 0.9601139601139601
+        },
+        "0.7": {
+          "accuracy": 0.990909090909091,
+          "macro_f1": 0.9868088043561624
+        },
+        "0.6": {
+          "accuracy": 0.9957537154989384,
+          "macro_f1": 0.992498533232755
+        },
+        "0.5": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      }
+    },
+    "zero_shot_nli": {
+      "macro_f1": 0.4125560005596987,
+      "macro_f1_ci95": [
+        0.372252634118766,
+        0.4514202470697908
+      ],
+      "balanced_accuracy": 0.4294277757306899,
+      "per_class_f1": {
+        "supported": 0.3342776203966006,
+        "contradicted": 0.45625,
+        "insufficient_evidence": 0.44714038128249567
+      },
+      "n": 785
+    }
+  },
+  "treaty": {
+    "cross_encoder": {
+      "runs": [
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 0,
+          "best_epoch": 3,
+          "val_macro_f1": 0.8577522903699558,
+          "minutes": 2.07,
+          "macro_f1": 0.6758398074187548,
+          "macro_f1_ci95": [
+            0.6462232980400888,
+            0.7090303276445802
+          ],
+          "balanced_accuracy": 0.6945475367874074,
+          "per_class_f1": {
+            "supported": 0.3918918918918919,
+            "contradicted": 0.6356275303643725,
+            "insufficient_evidence": 1.0
+          },
+          "n": 1182
+        },
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 1,
+          "best_epoch": 3,
+          "val_macro_f1": 0.8979864583794308,
+          "minutes": 2.06,
+          "macro_f1": 0.9130733438987092,
+          "macro_f1_ci95": [
+            0.8926593604494096,
+            0.9321194948379694
+          ],
+          "balanced_accuracy": 0.9130798009516545,
+          "per_class_f1": {
+            "supported": 0.8684546615581098,
+            "contradicted": 0.8707653701380176,
+            "insufficient_evidence": 1.0
+          },
+          "n": 1182
+        },
+        {
+          "model": "microsoft/deberta-v3-small",
+          "seed": 2,
+          "best_epoch": 3,
+          "val_macro_f1": 0.9190296844552024,
+          "minutes": 2.07,
+          "macro_f1": 0.9197075879806378,
+          "macro_f1_ci95": [
+            0.8993109894506693,
+            0.9340167640918379
+          ],
+          "balanced_accuracy": 0.9196264318084214,
+          "per_class_f1": {
+            "supported": 0.8748353096179183,
+            "contradicted": 0.8842874543239951,
+            "insufficient_evidence": 1.0
+          },
+          "n": 1182
+        }
+      ],
+      "macro_f1_mean": 0.8362069130993673,
+      "macro_f1_sd": 0.1389215956463112,
+      "ensemble": {
+        "macro_f1": 0.9036585365853659,
+        "macro_f1_ci95": [
+          0.8809276303819477,
+          0.925467876889805
+        ],
+        "balanced_accuracy": 0.9035995786567869,
+        "per_class_f1": {
+          "supported": 0.85,
+          "contradicted": 0.8609756097560975,
+          "insufficient_evidence": 1.0
+        },
+        "n": 1182
+      },
+      "risk_coverage": {
+        "1.0": {
+          "accuracy": 0.9035532994923858,
+          "macro_f1": 0.9036585365853659
+        },
+        "0.9": {
+          "accuracy": 0.9078947368421053,
+          "macro_f1": 0.9015181423393029
+        },
+        "0.8": {
+          "accuracy": 0.9090909090909091,
+          "macro_f1": 0.8868335043514612
+        },
+        "0.7": {
+          "accuracy": 0.9383313180169287,
+          "macro_f1": 0.9096103896103896
+        },
+        "0.6": {
+          "accuracy": 0.9605077574047954,
+          "macro_f1": 0.9378170099481574
+        },
+        "0.5": {
+          "accuracy": 0.9627749576988156,
+          "macro_f1": 0.923945521506497
+        }
+      }
+    },
+    "zero_shot_nli": {
+      "macro_f1": 0.46609786405090436,
+      "macro_f1_ci95": [
+        0.4397097085986339,
+        0.4906354280938653
+      ],
+      "balanced_accuracy": 0.4627645489927474,
+      "per_class_f1": {
+        "supported": 0.5231788079470199,
+        "contradicted": 0.493801652892562,
+        "insufficient_evidence": 0.3813131313131313
+      },
+      "n": 1182
+    }
+  },
+  "agent_pipeline": {
+    "llm": "Qwen/Qwen2.5-1.5B-Instruct",
+    "claims": 600,
+    "llm_raw": {
+      "macro_f1": 0.39952199785386794,
+      "macro_f1_ci95": [
+        0.3514706674914478,
+        0.4487993848286189
+      ],
+      "balanced_accuracy": 0.44500000000000006,
+      "per_class_f1": {
+        "supported": 0.3358208955223881,
+        "contradicted": 0.5294117647058824,
+        "insufficient_evidence": 0.3333333333333333
+      },
+      "n": 600
+    },
+    "llm_audited": {
+      "macro_f1": 0.5653013281231828,
+      "macro_f1_ci95": [
+        0.5191097481591224,
+        0.6115729497542597
+      ],
+      "balanced_accuracy": 0.5916666666666667,
+      "per_class_f1": {
+        "supported": 0.3333333333333333,
+        "contradicted": 0.597864768683274,
+        "insufficient_evidence": 0.7647058823529411
+      },
+      "n": 600
+    },
+    "cross_encoder_same_claims": {
+      "macro_f1": 0.9066643332749985,
+      "macro_f1_ci95": [
+        0.8846974119742763,
+        0.9277267036708456
+      ],
+      "balanced_accuracy": 0.9066666666666666,
+      "per_class_f1": {
+        "supported": 0.8606965174129353,
+        "contradicted": 0.8592964824120602,
+        "insufficient_evidence": 1.0
+      },
+      "n": 600
+    },
+    "lookup_same_claims": {
+      "macro_f1": 1.0,
+      "macro_f1_ci95": [
+        1.0,
+        1.0
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_f1": {
+        "supported": 1.0,
+        "contradicted": 1.0,
+        "insufficient_evidence": 1.0
+      },
+      "n": 600
+    },
+    "audit_counts": {
+      "ok": 478,
+      "year_outside_record": 89,
+      "record_does_not_match_claim": 25,
+      "uncited_or_unretrieved_record": 8
+    },
+    "invalid_outputs": 0,
+    "agreement_coverage": 0.5933333333333334,
+    "agreement_accuracy": 0.9269662921348315,
+    "agreement_report": {
+      "macro_f1": 0.8961988304093568,
+      "macro_f1_ci95": [
+        0.8551297979415162,
+        0.9332817428662904
+      ],
+      "balanced_accuracy": 0.8777552400270453,
+      "per_class_f1": {
+        "supported": 0.7719298245614035,
+        "contradicted": 0.9166666666666666,
+        "insufficient_evidence": 1.0
+      },
+      "n": 356
+    }
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "claims": 600,
+  "second_verifier": "country_pair_mlp",
+  "mlp_same_claims": {
+    "macro_f1": 0.8083245975854139,
+    "macro_f1_ci95": [
+      0.7703603472789314,
+      0.8459371343060827
+    ],
+    "balanced_accuracy": 0.8083333333333332,
+    "per_class_f1": {
+      "supported": 0.7246376811594203,
+      "contradicted": 0.7028423772609819,
+      "insufficient_evidence": 0.9974937343358395
+    },
+    "n": 600
+  },
+  "lookup_same_claims": {
+    "macro_f1": 1.0,
+    "macro_f1_ci95": [
+      1.0,
+      1.0
+    ],
+    "balanced_accuracy": 1.0,
+    "per_class_f1": {
+      "supported": 1.0,
+      "contradicted": 1.0,
+      "insufficient_evidence": 1.0
+    },
+    "n": 600
+  },
+  "models": {
+    "qwen2.5:3b": {
+      "llm_raw": {
+        "macro_f1": 0.4788837568925876,
+        "macro_f1_ci95": [
+          0.42892515536605297,
+          0.524631710554694
+        ],
+        "balanced_accuracy": 0.535,
+        "per_class_f1": {
+          "supported": 0.6186440677966102,
+          "contradicted": 0.20168067226890757,
+          "insufficient_evidence": 0.6163265306122448
+        },
+        "n": 600
+      },
+      "llm_audited": {
+        "macro_f1": 0.5312010534744044,
+        "macro_f1_ci95": [
+          0.4879964598177356,
+          0.5719424779602468
+        ],
+        "balanced_accuracy": 0.6016666666666667,
+        "per_class_f1": {
+          "supported": 0.665083135391924,
+          "contradicted": 0.20425531914893616,
+          "insufficient_evidence": 0.7242647058823529
+        },
+        "n": 600
+      },
+      "audit_counts": {
+        "ok": 546,
+        "year_outside_record": 43,
+        "record_does_not_match_claim": 10,
+        "uncited_or_unretrieved_record": 1
+      },
+      "invalid_outputs": 0,
+      "raw_accuracy_by_kind": {
+        "day_precision": 0.931,
+        "event": 0.619,
+        "future": 0.6053,
+        "status": 0.3734,
+        "uncovered_treaty": 1.0
+      },
+      "agreement_coverage": 0.59,
+      "agreement_accuracy": 0.8983050847457628
+    },
+    "llama3.2:3b": {
+      "llm_raw": {
+        "macro_f1": 0.4794472840369511,
+        "macro_f1_ci95": [
+          0.44290501830491447,
+          0.5119232515407477
+        ],
+        "balanced_accuracy": 0.5216666666666666,
+        "per_class_f1": {
+          "supported": 0.6172413793103448,
+          "contradicted": 0.2924901185770751,
+          "insufficient_evidence": 0.5286103542234333
+        },
+        "n": 600
+      },
+      "llm_audited": {
+        "macro_f1": 0.5078687389058424,
+        "macro_f1_ci95": [
+          0.47156991862616315,
+          0.5446198228968135
+        ],
+        "balanced_accuracy": 0.56,
+        "per_class_f1": {
+          "supported": 0.6322067594433399,
+          "contradicted": 0.2564102564102564,
+          "insufficient_evidence": 0.6349892008639308
+        },
+        "n": 600
+      },
+      "audit_counts": {
+        "ok": 503,
+        "record_does_not_match_claim": 47,
+        "year_outside_record": 40,
+        "uncited_or_unretrieved_record": 9,
+        "invalid_output": 1
+      },
+      "invalid_outputs": 1,
+      "raw_accuracy_by_kind": {
+        "day_precision": 0.0,
+        "event": 0.7024,
+        "future": 0.5965,
+        "status": 0.4968,
+        "uncovered_treaty": 1.0
+      },
+      "agreement_coverage": 0.5366666666666666,
+      "agreement_accuracy": 0.8881987577639752
+    },
+    "mistral:7b": {
+      "llm_raw": {
+        "macro_f1": 0.47190514263748434,
+        "macro_f1_ci95": [
+          0.4251897307177728,
+          0.5137939965527587
+        ],
+        "balanced_accuracy": 0.5083333333333333,
+        "per_class_f1": {
+          "supported": 0.5968253968253968,
+          "contradicted": 0.4234527687296417,
+          "insufficient_evidence": 0.39543726235741444
+        },
+        "n": 600
+      },
+      "llm_audited": {
+        "macro_f1": 0.6272492128890984,
+        "macro_f1_ci95": [
+          0.5834225277067265,
+          0.670917732487321
+        ],
+        "balanced_accuracy": 0.6466666666666666,
+        "per_class_f1": {
+          "supported": 0.6569872958257713,
+          "contradicted": 0.4575645756457565,
+          "insufficient_evidence": 0.7671957671957672
+        },
+        "n": 600
+      },
+      "audit_counts": {
+        "ok": 484,
+        "year_outside_record": 89,
+        "uncited_or_unretrieved_record": 21,
+        "record_does_not_match_claim": 5,
+        "invalid_output": 1
+      },
+      "invalid_outputs": 1,
+      "raw_accuracy_by_kind": {
+        "day_precision": 0.0,
+        "event": 0.5476,
+        "future": 0.2018,
+        "status": 0.6551,
+        "uncovered_treaty": 1.0
+      },
+      "agreement_coverage": 0.595,
+      "agreement_accuracy": 0.8991596638655462
+    },
+    "qwen2.5:7b": {
+      "llm_raw": {
+        "macro_f1": 0.45649748803158774,
+        "macro_f1_ci95": [
+          0.42600748397621013,
+          0.48708701892285783
+        ],
+        "balanced_accuracy": 0.5333333333333333,
+        "per_class_f1": {
+          "supported": 0.6740088105726872,
+          "contradicted": 0.6085271317829457,
+          "insufficient_evidence": 0.08695652173913043
+        },
+        "n": 600
+      },
+      "llm_audited": {
+        "macro_f1": 0.7285703963027315,
+        "macro_f1_ci95": [
+          0.6922263618255946,
+          0.7661816404952514
+        ],
+        "balanced_accuracy": 0.73,
+        "per_class_f1": {
+          "supported": 0.6771653543307087,
+          "contradicted": 0.7461928934010152,
+          "insufficient_evidence": 0.7623529411764706
+        },
+        "n": 600
+      },
+      "audit_counts": {
+        "ok": 405,
+        "year_outside_record": 96,
+        "uncited_or_unretrieved_record": 87,
+        "record_does_not_match_claim": 12
+      },
+      "invalid_outputs": 0,
+      "raw_accuracy_by_kind": {
+        "day_precision": 0.0517,
+        "event": 0.881,
+        "future": 0.0439,
+        "status": 0.7468,
+        "uncovered_treaty": 0.0714
+      },
+      "agreement_coverage": 0.6333333333333333,
+      "agreement_accuracy": 0.9473684210526315
+    },
+    "llama3.1:8b": {
+      "llm_raw": {
+        "macro_f1": 0.42941957271712033,
+        "macro_f1_ci95": [
+          0.39060866532939365,
+          0.46473442177572655
+        ],
+        "balanced_accuracy": 0.4916666666666667,
+        "per_class_f1": {
+          "supported": 0.6114864864864865,
+          "contradicted": 0.48293963254593175,
+          "insufficient_evidence": 0.19383259911894274
+        },
+        "n": 600
+      },
+      "llm_audited": {
+        "macro_f1": 0.6741962701114311,
+        "macro_f1_ci95": [
+          0.6378594587752099,
+          0.7068611940042147
+        ],
+        "balanced_accuracy": 0.6783333333333333,
+        "per_class_f1": {
+          "supported": 0.667910447761194,
+          "contradicted": 0.5657894736842105,
+          "insufficient_evidence": 0.7888888888888889
+        },
+        "n": 600
+      },
+      "audit_counts": {
+        "ok": 465,
+        "year_outside_record": 101,
+        "record_does_not_match_claim": 28,
+        "uncited_or_unretrieved_record": 4,
+        "invalid_output": 2
+      },
+      "invalid_outputs": 2,
+      "raw_accuracy_by_kind": {
+        "day_precision": 0.0,
+        "event": 0.75,
+        "future": 0.0614,
+        "status": 0.6646,
+        "uncovered_treaty": 0.5
+      },
+      "agreement_coverage": 0.6283333333333333,
+      "agreement_accuracy": 0.8938992042440318
+    }
+  }
+}

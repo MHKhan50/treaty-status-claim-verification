@@ -1,0 +1,214 @@
+{
+  "retrieval_tfidf": {
+    "recall@1": 0.8384094754653131,
+    "recall@3": 0.9767343485617598,
+    "recall@5": 0.9978849407783418,
+    "mrr": 0.9063522278623802,
+    "n": 4728
+  },
+  "country": {
+    "test_claims": 785,
+    "majority": {
+      "macro_f1": 0.18074899411946765,
+      "macro_f1_ci95": [
+        0.16891393705844573,
+        0.19091324294154483
+      ],
+      "balanced_accuracy": 0.3333333333333333,
+      "per_class_f1": {
+        "supported": 0.0,
+        "contradicted": 0.0,
+        "insufficient_evidence": 0.542246982358403
+      },
+      "n": 785,
+      "label": "insufficient_evidence"
+    },
+    "claim_lr": {
+      "macro_f1": 0.732525051209655,
+      "macro_f1_ci95": [
+        0.7001697169414868,
+        0.7661093649896019
+      ],
+      "balanced_accuracy": 0.7331003867791842,
+      "per_class_f1": {
+        "supported": 0.6370370370370371,
+        "contradicted": 0.5605381165919282,
+        "insufficient_evidence": 1.0
+      },
+      "n": 785,
+      "param": 1.0,
+      "val_macro_f1": 0.780390688385446
+    },
+    "pair_lr": {
+      "macro_f1": 0.7245897921298483,
+      "macro_f1_ci95": [
+        0.6905704063260716,
+        0.7588601747404417
+      ],
+      "balanced_accuracy": 0.7248983380055103,
+      "per_class_f1": {
+        "supported": 0.5855670103092784,
+        "contradicted": 0.5968379446640316,
+        "insufficient_evidence": 0.9913644214162349
+      },
+      "n": 785,
+      "param": 0.3,
+      "val_macro_f1": 0.7843079497048193
+    },
+    "pair_mlp": {
+      "macro_f1": 0.828448258513886,
+      "macro_f1_ci95": [
+        0.788370516084218,
+        0.867083372955684
+      ],
+      "balanced_accuracy": 0.828637148262143,
+      "per_class_f1": {
+        "supported": 0.75,
+        "contradicted": 0.7370600414078675,
+        "insufficient_evidence": 0.9982847341337907
+      },
+      "n": 785,
+      "param": 0.001,
+      "val_macro_f1": 0.820552776333244
+    },
+    "pair_lr_gold": {
+      "macro_f1": 0.7219407013556296,
+      "macro_f1_ci95": [
+        0.689814992642596,
+        0.756070772274836
+      ],
+      "balanced_accuracy": 0.7232190486339903,
+      "per_class_f1": {
+        "supported": 0.5708333333333333,
+        "contradicted": 0.5984251968503937,
+        "insufficient_evidence": 0.9965635738831615
+      },
+      "n": 785,
+      "param": 1.0,
+      "val_macro_f1": 0.7515255110351902
+    },
+    "lookup_agent": {
+      "macro_f1": 1.0,
+      "macro_f1_ci95": [
+        1.0,
+        1.0
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_f1": {
+        "supported": 1.0,
+        "contradicted": 1.0,
+        "insufficient_evidence": 1.0
+      },
+      "n": 785
+    },
+    "by_kind_lookup_acc": {
+      "day_precision": 1.0,
+      "event": 1.0,
+      "future": 1.0,
+      "status": 1.0,
+      "uncovered_treaty": 1.0
+    }
+  },
+  "treaty": {
+    "test_claims": 1182,
+    "majority": {
+      "macro_f1": 0.1660313426514189,
+      "macro_f1_ci95": [
+        0.1559649326316161,
+        0.17600664176006642
+      ],
+      "balanced_accuracy": 0.3333333333333333,
+      "per_class_f1": {
+        "supported": 0.0,
+        "contradicted": 0.0,
+        "insufficient_evidence": 0.49809402795425667
+      },
+      "n": 1182,
+      "label": "insufficient_evidence"
+    },
+    "claim_lr": {
+      "macro_f1": 0.583395162415045,
+      "macro_f1_ci95": [
+        0.5582610968432282,
+        0.6098630107795417
+      ],
+      "balanced_accuracy": 0.6038946471036928,
+      "per_class_f1": {
+        "supported": 0.2902711323763955,
+        "contradicted": 0.5038167938931297,
+        "insufficient_evidence": 0.9560975609756097
+      },
+      "n": 1182,
+      "param": 1.0,
+      "val_macro_f1": 0.7943585077343039
+    },
+    "pair_lr": {
+      "macro_f1": 0.5870025457669161,
+      "macro_f1_ci95": [
+        0.56600654944739,
+        0.6106199365954005
+      ],
+      "balanced_accuracy": 0.6563189730507001,
+      "per_class_f1": {
+        "supported": 0.13071895424836602,
+        "contradicted": 0.6391382405745063,
+        "insufficient_evidence": 0.9911504424778761
+      },
+      "n": 1182,
+      "param": 3.0,
+      "val_macro_f1": 0.7987779329608938
+    },
+    "pair_mlp": {
+      "macro_f1": 0.623380826940846,
+      "macro_f1_ci95": [
+        0.5962491424351171,
+        0.6509463381507125
+      ],
+      "balanced_accuracy": 0.6415740972208869,
+      "per_class_f1": {
+        "supported": 0.3142389525368249,
+        "contradicted": 0.5622406639004149,
+        "insufficient_evidence": 0.9936628643852978
+      },
+      "n": 1182,
+      "param": 0.001,
+      "val_macro_f1": 0.8178179076925213
+    },
+    "pair_lr_gold": {
+      "macro_f1": 0.5699818153419075,
+      "macro_f1_ci95": [
+        0.5428431558521132,
+        0.5989146726111227
+      ],
+      "balanced_accuracy": 0.6134581979244788,
+      "per_class_f1": {
+        "supported": 0.24196597353497165,
+        "contradicted": 0.5510204081632653,
+        "insufficient_evidence": 0.9169590643274854
+      },
+      "n": 1182,
+      "param": 3.0,
+      "val_macro_f1": 0.7788958770090845
+    },
+    "lookup_agent": {
+      "macro_f1": 1.0,
+      "macro_f1_ci95": [
+        1.0,
+        1.0
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_f1": {
+        "supported": 1.0,
+        "contradicted": 1.0,
+        "insufficient_evidence": 1.0
+      },
+      "n": 1182
+    },
+    "by_kind_lookup_acc": {
+      "day_precision": 1.0,
+      "event": 1.0,
+      "future": 1.0,
+      "status": 1.0
+    }
+  }
+}

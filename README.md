@@ -4,7 +4,7 @@
 
 **Verifying public claims about arms-control treaty status against official records: lexical baselines, a fine-tuned cross-encoder, zero-shot NLI and a multi-agent LLM pipeline with provenance checks and abstention.**
 
-Version `0.4.1` · Python `3.10+`
+Version `0.5.0` · Python `3.10+`
 
 > **Scope.** Public treaty participation only (signature, ratification, accession, withdrawal). No information on weapons, materials, delivery, deployment or targeting. Labels describe whether the published records support a claim; they are not legal opinions or compliance findings.
 

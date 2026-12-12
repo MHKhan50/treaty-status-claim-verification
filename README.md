@@ -57,6 +57,8 @@ Macro-F1 on the test sets with 95% country-level bootstrap intervals. Corpus: 78
 | Zero-shot NLI (DeBERTa-v3-small) | 0.413 [0.372, 0.451] | 0.466 [0.440, 0.491] |
 | Lookup agent (parser + record check) | 1.000 | 1.000 |
 
+![Macro-F1 by verifier](figures/verifiers.png)
+
 Retrieval Recall@1: TF-IDF 0.838, e5-small 0.944.
 
 Re-run on Kaggle on 1 December 2026 with the corrected provenance audit (below): every baseline and cross-encoder number above was reproduced exactly. Full outputs, including all 600 agent traces: `results/kaggle-2026-12-01/`.

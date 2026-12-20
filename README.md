@@ -132,3 +132,9 @@ treatyverify local --models qwen2.5:3b llama3.2:3b mistral:7b qwen2.5:7b llama3.
 ```
 
 Please also cite the UNODA Treaties Database and Our World in Data.
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
